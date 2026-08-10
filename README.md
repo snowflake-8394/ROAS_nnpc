@@ -20,8 +20,7 @@ DHCP, ICMP
 �
 �
  Topology Diagram
-*Place an exported PNG diagram of your Packet Tracer topology below:*
-![Network Topology](docs/network_topology_diagram.png)
+![alt text](<Screenshot 2026-08-04 170039.png>)
 ## 
 �
 �
